@@ -1,0 +1,52 @@
+# .gitignore para .NET MAUI y Privacidad
+
+## Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.ide/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
+*.v12.suo
+
+## .NET MAUI / Xamarin
+AppPackages/
+BundleArtifacts/
+*.apk
+*.aab
+*.ipa
+*.dll
+*.pdb
+*.exe
+*.msi
+*.msix
+*.appx
+*.appxbundle
+*.msixbundle
+
+## Archivos Personales y Privados (Protección de datos)
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.xlsx
+*.txt
+!README.md
+!AboutAssets.txt
+secrets.json
+.env
+*.pfx
+*.keystore
+*.jks
+
+## Sistema
+Thumbs.db
+.DS_Store
+desktop.ini
